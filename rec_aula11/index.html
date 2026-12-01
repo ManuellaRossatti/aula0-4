@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 11</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        picture {
+        display: block;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        video,
+        iframe {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Michael Jackson</h1>
+    <picture>
+        <source media="(max-width: 760px)" srcset="img/mike1.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="img/mike2.png" type="image/png">        
+        <img src="img/mike.png"alt="Exemplo de imagem flexível">
+    </picture> <br>
+
+
+    <p>Audio para baixar e colocar como despertador: </p>
+    <audio preload="metadata" controls>
+        <source src="audio/heehee.mp3" type="audio/mpeg">
+        <p>Seu navegador não suporta áudio.</p>
+    </audio> <br>
+
+    <p>Vídeo do Michael em 1995 na MTV Awards cantando e dançando por 15 minutos lindamente: </p> <br>
+
+    <video 
+        width="1200" 
+        poster="img/michael.png" 
+        controls 
+        preload="metadata">
+        <source src="video/[ 4K 120FPS ] Michael Jackson - MTV Video Music Awards Performance, 1995 (Remastered) 1080P.mp4" type="video/mp4">
+        <p>Seu navegador não suporta vídeo.</p>
+    </video> <br>
+
+    <p>Acesse o clipe de Ghosts também:
+
+    </p> <br>
+    
+    <iframe
+        src="https://youtu.be/Xh9Cp4rd7mI?si=PhyKQmMg4ceqjYcR"
+        title="Vídeo de Ghosts"
+        allowfullscreen
+    ></iframe> <br>
+    <a href="https://youtu.be/Xh9Cp4rd7mI?si=PhyKQmMg4ceqjYcR" target="_blank"
+    rel="external noopener"> 
+        Vídeo de Ghosts
+    </a>
+</body>
+</html>
