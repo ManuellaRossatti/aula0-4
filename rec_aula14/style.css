@@ -18,7 +18,7 @@ h1{
     font-weight: bold;
     line-height: 100px;
     display: inline-block;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family:Verdana, Geneva, Tahoma, display, sans-serif;
     text-align: center;
     display: flex;
     align-items: center;
@@ -42,7 +42,7 @@ h2 {
     font-size: xx-large;
     font-weight: bolder;
     line-height: 60px;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family:Verdana, Geneva, Tahoma, display, sans-serif;
     color: #f2f2f2;
     text-align: center;
     max-width: 800px;
@@ -50,8 +50,31 @@ h2 {
     padding: 25px;
 }
 
+h3 {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #f2f2f2;
+    text-align: center;
+}
 p {
     font-size: 60px;
+    font-weight: 100;
+    line-height: 30px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: transparent;
+    list-style: none;
+    color: #f2f2f2;
+    margin: 0 auto 30px auto;
+    padding: 25px;
+    text-align:justify;
+    font-size: medium;
+    text-decoration: none;
+}
+
+.trecho {
+    font-size: 20px;
     font-weight: 100;
     line-height: 30px;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -64,4 +87,3 @@ p {
     font-size: medium;
     text-decoration: none;
 }
-
