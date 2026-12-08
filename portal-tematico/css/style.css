@@ -278,7 +278,6 @@ footer {
   box-shadow: 0 5px 15px rgba(184, 29, 19, 0.3);
 }
 
-/* Galeria de Fotografias (todas dentro da mesma caixa .obras, sem sub-caixas) */
 .galeria-lenin {
   display: flex;
   flex-direction: column;
