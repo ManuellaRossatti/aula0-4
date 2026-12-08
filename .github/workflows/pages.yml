@@ -28,7 +28,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: HTML_CSS/EXERCICIOS/ex006
+          path: portal-tematico
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
