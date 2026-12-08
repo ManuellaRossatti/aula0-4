@@ -4,31 +4,169 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>midias</title>
+    <link rel="icon" type="image/png" href="img/carta_meio.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <main>
-        <section>
-            <img src="img/lenin3.png" alt="Lenin" class="img-1"> 
+<body> 
 
-            <h3>PDF's</h3>
-            <h4>Que Fazer? - I. V. U. Lenin </h4>
-            <nav>
-                <a href="arquivos/Que-Fazer-Lenin-PDF-Site.pdf">Que Fazer?</a>
-            </nav>
-            <h4>Estado e a Revolução - I. V. U. Lenin </h4>
-            <nav>
-                <a href="arquivos/estado-e-a-revolucao.pdf">Estado e a Revolução</a>
-            </nav>
-            <h4> Biografia - Lenin - Instituto Marx-Engels-Lenin-Stalin </h4>
-            <nav>
-                <a href="arquivos/lenin.pdf">Lenin</a>
-            </nav>
-            <h4> Outras Obras de Lenin - PDF com links para outras obras de Lenin</h4>
-            <nav>
-                <a href="arquivos/Outras-obras-de-Lenin.pdf">Outras Obras de Lenin</a>
-            </nav>
+    <section class="banner">
+           <img src="img/lenin3.png" alt="Lenin"> 
+           <h1>Mídias e Documentos</h1>
+           <p>Obras, Fotos, Áudios e Vídeos</p>
+    </section>
+    <main>
+        
+           
+        <section class="obras">
+            <h2>Obras e documentos</h2>
+
+            <dl>
+                <dt>Que Fazer?</dt>
+                <dd>Que Fazer? — V. I. Lenin</dd>
+                <dd>
+                    <a href="arquivos/Que-Fazer-Lenin-PDF-Site.pdf"target="_blank"
+                        rel="external noopener"
+                        download="Que-Fazer-Lenin-PDF-Site.pdf">
+                        
+                        Ler obra em PDF
+                    </a>
+                </dd>
+
+                <dt>Estado e a Revolução</dt>
+                <dd>Estado e a Revolução — V. I. Lenin</dd>
+                <dd>
+                    <a href="arquivos/estado-e-a-revolucao.pdf"target="_blank"
+                        rel="external noopener"
+                        download="estado-e-a-revolucao.pdf">
+                        
+                        Ler obra em PDF
+                    </a>
+                </dd>
+
+                <dt>Biografia</dt>
+                <dd>Biografia de Lenin — Instituto Marx-Engels-Lenin-Stalin</dd>
+                <dd>
+                    <a href="arquivos/lenin.pdf"target="_blank"
+                        rel="external noopener"
+                        download="lenin.pdf">
+                        
+                        Ler biografia em PDF
+                    </a>
+                </dd>
+
+                <dt>Outras Obras de Lenin</dt>
+                <dd>PDF com links para outras obras de Lenin.</dd>
+                    <dd>
+                        <a href="arquivos/Outras-obras-de-Lenin.pdf"target="_blank"
+                            rel="external noopener"
+                            download="Outras-obras-de-Lenin.pdf">
+                            
+                            Consultar outras obras
+                        </a>
+                </dd>
+            </dl>
         </section>
+
+
+        <section class="obras">
+            <h2>Fotografias</h2>
+             <section class="galeria-lenin">
+
+        <article class="card-midia">
+            <picture>
+                <source
+                    media="(max-width: 600px)"
+                    srcset="arquivos/midias/lenin-01.png">
+                <img
+                    src="img/lenin4.jpg"
+                    alt="Lenin discursando diante de uma multidão"
+                    loading="lazy">
+            </picture>
+                <h2>Manifestações</h2>
+                <p>Lenin em meio a uma multidão durante um evento público.</p>
+          
+        </article>
+
+        <article class="card-midia">
+            <picture>
+                <source
+                    media="(max-width: 600px)"
+                    srcset="arquivos/midias/lenin-02.jpg">
+                <img
+                    src="img/lenin5.jpg"
+                    alt="Retrato de Lenin usando um casaco escuro"
+                    loading="lazy">
+            </picture>
+                <h2>Um momento de Lenin</h2>
+                <p>Retrato de Lenin em uma ocasião informal.</p>
+        </article>
+
+        <article class="card-midia">
+            <picture>
+                <source
+                    media="(max-width: 600px)"
+                    srcset="arquivos/midias/lenin-03.jpg">
+                <img
+                    src="img/lenin6.jpg"
+                    alt="Lenin sentado ao lado de um cachorro"
+                    loading="lazy">
+            </picture>
+                <h2>Um lado ativista</h2>
+                <p>Lenin falando em um evento público.</p>
+        </article>
+
+        <article class="card-midia">
+            <picture>
+                <source
+                    media="(max-width: 600px)"
+                    srcset="arquivos/midias/lenin-04.jpg">
+                <img
+                    src="img/lenin7.jpg"
+                    alt="Lenin discursando de uma tribuna"
+                    loading="lazy">
+            </picture>
+        </article>
+        </section>
+
+        <section>
+            <h2> Áudios </h2>
+            <p>Áudio de Lenin sobre "Como o povo trabalhador pode ser salvo da opressão dos latifundiários e capitalistas para sempre."</p>
+            <audio preload="metadata" controls>
+                <source src="audio/Lenin_-_How_The_Working_People_Can_Be_Saved_From_The_Oppression_Of_The_Landowners_And_Capitalists_For_Ever.ogg" type="audio/mpeg">
+                <source src="audio/Lenin_-_How_The_Working_People_Can_Be_Saved_From_The_Oppression_Of_The_Landowners_And_Capitalists_For_Ever.ogg" type="audio/ogg">
+                <p> Audio Lenin.</p>
+            </audio>
+            <p>Áudio de Lenin sobre "O que é o poder Soviético."</p>
+            <audio preload="metadata" controls>
+                <source src="audio/Lenin_-_What_Is_Soviet_Power.ogg" type="audio/mpeg">
+                <source src="audio/Lenin_-_What_Is_Soviet_Power.ogg" type="audio/ogg">
+                <p> Audio Lenin.</p>
+            </audio>
+        </section>
+
+        <section class="video">
+            <h2>Vídeo de Lenin</h2>
+            <video
+                width="600"
+                poster="img/lenin9.jpg"
+                controls
+                preload="metadata"
+                >
+                <source src="video/lenin.mp4" type="video/mp4">
+                <source src="video/lenin.mp4" type="video/webm">
+                <p>Video Lenin</p>
+            </video>
+        </section>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+            </nav>
+
+        <footer>
+            © 2026 - Todos os direitos reservados.
+        </footer>
+        </section>
+            
     </main>
 </body>
 </html>

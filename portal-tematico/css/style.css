@@ -10,6 +10,8 @@ body {
   overflow-x: hidden;
 }
 
+/* index */
+
 header {
   display: flex;
   flex-direction: column;
@@ -81,8 +83,11 @@ nav a:hover {
 footer {
     padding: 20px;
     text-align: center;
-    color: #0c0b0b;
+    border-radius: 10px;
+    box-shadow: none;
 }
+
+
 
 .img-1 {
     margin: 20px auto;
@@ -97,6 +102,7 @@ footer {
     transform: translateY(-8px) scale(1.02);
 }
 
+/* cartas comunistas */
 
 .baralho {
   position: relative;
@@ -118,17 +124,14 @@ footer {
 
 .esquerda {
   transform: translateX(-130px) rotate(-8deg);
-  z-index: 1;
 }
 
 .centro {
   transform: translateY(-5px) scale(1.05);
-  z-index: 3;
 }
 
 .direita {
   transform: translateX(130px) rotate(8deg);
-  z-index: 2;
 }
 
 
@@ -145,6 +148,141 @@ footer {
 }
 
 .carta:hover {
-  z-index: 10;
   filter: brightness(1.1);
+}
+
+/* midias */
+
+
+.banner {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    border-radius: 0;
+    box-shadow: none;
+    transition: transform 0.4s ease;
+}
+
+.banner img:hover {
+    transform: scale(1.01);
+}
+
+.banner {
+    width: 100%;
+    position: relative;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.banner h1 {
+    position: absolute;
+    top: 35%;
+    left: 7%;
+    color: #E8B948;
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    text-shadow: 2px 3px 8px black;
+}
+
+.banner p {
+    position: absolute;
+    top: 45%;
+    left: 7%;
+    color: #F4EFE6;
+    font-size: 1.5rem;
+    letter-spacing: 5px;
+}
+
+
+.obras {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: rgba(41, 31, 31, 0.589);
+    border-radius: 10px;
+    color: #F4EFE6;
+    font-family: Georgia, serif;
+}
+
+.obras h2 {
+    color: #F4EFE6;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    border-left: 5px solid #B81D13;
+    padding-left: 15px;
+}
+
+.obras dl {
+    margin: 0;
+}
+
+.obras dt {
+    color: #E8B948;
+    font-size: 1.35rem;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.obras dd {
+    margin-left: 0;
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #F4EFE6;
+}
+
+.obras dd a {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #F4EFE6;
+    text-decoration: none;
+    border: 1px solid #E8B948;
+    border-radius: 8px;
+    background-color: rgba(184, 29, 19, 0.15);
+    transition: all 0.3s ease;
+}
+
+.obras dd a:hover {
+    background-color: #B81D13;
+    border-color: #B81D13;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(184, 29, 19, 0.3);
+}
+
+picture img{
+    display: block;
+    margin: 0 auto 20px;
+    max-width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+audio {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 600px;
+}
+
+video {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 16px;
+    overflow: hidden;
 }
