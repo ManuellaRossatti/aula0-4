@@ -1,5 +1,5 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
@@ -8,6 +8,7 @@ body {
   color: #F4EFE6;
   font-family: 'Georgia', serif;
   overflow-x: hidden;
+  line-height: 1.6;
 }
 
 /* index */
@@ -21,22 +22,30 @@ header {
 }
 
 header h1 {
-  font-size: clamp(2.5rem, 4.5vw, 4.2rem);
+  font-size: clamp(1.8rem, 4.5vw, 4.2rem);
   text-transform: uppercase;
   letter-spacing: 2px;
-  line-height: 1.08;
+  line-height: 1.15;
   margin: 0 0 20px 0;
   color: #F4EFE6;
   border-left: 6px solid #B81D13;
-  padding-left: 22px;
+  padding-left: 20px;
+  max-width: 1000px;
+}
+
+header p {
+  max-width: 750px;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #dcd5c9;
+  margin: 0;
 }
 
 nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
-  padding-left: 28px;
   justify-content: center;
-
+  margin: 35px 0 15px;
 }
 
 nav a {
@@ -63,46 +72,55 @@ nav a:hover {
 
 
 .conteudo {
-    width: 100%;
-    max-width: none;
-    margin: 0 auto;
-    padding: 20px 5%;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 5%;
 }
-
 
 .section-1 {
-    width: 100%;
-    max-width: none;
-    margin: 0 auto;
-    padding: 35px 45px;
-    background-color: rgba(82, 51, 51, 0.589);
-    border-radius: 10px;
-    box-shadow: none;
+  width: 100%;
+  margin: 0 auto;
+  padding: 35px 45px;
+  background-color: rgba(82, 51, 51, 0.589);
+  border-radius: 10px;
 }
 
-footer {
-    padding: 20px;
-    text-align: center;
-    border-radius: 10px;
-    box-shadow: none;
+.section-1 h2 {
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  color: #E8B948;
+  margin-top: 0;
+  margin-bottom: 20px;
+  line-height: 1.3;
 }
 
-
+.section-1 p {
+  margin-bottom: 18px;
+  text-align: justify;
+}
 
 .img-1 {
-    margin: 20px auto;
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(253, 0, 0, 0.3);
-    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), filter 0.3s;
+  display: block;
+  margin: 25px auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(253, 0, 0, 0.3);
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), filter 0.3s;
 }
 
 .img-1:hover {
-    transform: translateY(-8px) scale(1.02);
+  transform: translateY(-8px) scale(1.02);
 }
 
-/* cartas comunistas */
+footer {
+  padding: 25px 20px;
+  text-align: center;
+  color: #b8b0a4;
+  font-size: 0.9rem;
+}
+
+/* cartas comunistinhas */
 
 .baralho {
   position: relative;
@@ -110,8 +128,9 @@ footer {
   justify-content: center;
   align-items: center;
   height: 420px;
-  margin: 40px auto; 
+  margin: 40px auto 10px;
   cursor: pointer;
+  overflow: hidden;
 }
 
 .carta {
@@ -121,168 +140,280 @@ footer {
   transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), filter 0.3s;
 }
 
-
 .esquerda {
   transform: translateX(-130px) rotate(-8deg);
 }
 
 .centro {
   transform: translateY(-5px) scale(1.05);
+  z-index: 2;
 }
 
 .direita {
   transform: translateX(130px) rotate(8deg);
 }
 
-
 .baralho:hover .esquerda {
   transform: translateX(-250px) rotate(-14deg) scale(1.08) translateY(-100px);
 }
 
 .baralho:hover .centro {
-  transform: translateY(-15px) rotate(14deg) scale(1.08) translateY(-50px);
+  transform: translateY(-65px) rotate(14deg) scale(1.08);
 }
 
 .baralho:hover .direita {
-  transform: translateX(250px) rotate(14deg) scale(1.08)  translateY(100px);
+  transform: translateX(250px) rotate(14deg) scale(1.08) translateY(100px);
 }
 
 .carta:hover {
   filter: brightness(1.1);
 }
-
 /* midias */
 
-
 .banner {
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
 }
 
 .banner img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-width: none;
-    border-radius: 0;
-    box-shadow: none;
-    transition: transform 0.4s ease;
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(0.65);
+  transition: transform 0.4s ease;
 }
 
-.banner img:hover {
-    transform: scale(1.01);
+.banner:hover img {
+  transform: scale(1.01);
 }
 
-.banner {
-    width: 100%;
-    position: relative;
-}
-
-.banner img {
-    display: block;
-    width: 100%;
-    height: auto;
+.banner-texto {
+  position: absolute;
+  top: 50%;
+  left: 7%;
+  transform: translateY(-50%);
+  padding-right: 7%;
 }
 
 .banner h1 {
-    position: absolute;
-    top: 35%;
-    left: 7%;
-    color: #E8B948;
-    font-family: Georgia, serif;
-    font-size: 3rem;
-    text-shadow: 2px 3px 8px black;
+  position: absolute;
+  top: 32%;
+  left: 7%;
+  margin: 0;
+  color: #E8B948;
+  font-family: Georgia, serif;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  text-shadow: 2px 3px 8px black;
 }
 
 .banner p {
-    position: absolute;
-    top: 45%;
-    left: 7%;
-    color: #F4EFE6;
-    font-size: 1.5rem;
-    letter-spacing: 5px;
+  position: absolute;
+  top: 52%;
+  left: 7%;
+  margin: 0;
+  color: #F4EFE6;
+  font-size: clamp(0.9rem, 2vw, 1.5rem);
+  letter-spacing: 3px;
+  text-shadow: 1px 2px 6px black;
 }
 
-
 .obras {
-    width: 100%;
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 35px;
-    background-color: rgba(41, 31, 31, 0.589);
-    border-radius: 10px;
-    color: #F4EFE6;
-    font-family: Georgia, serif;
+  width: 92%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 35px;
+  background-color: rgba(41, 31, 31, 0.589);
+  border-radius: 10px;
+  color: #F4EFE6;
+  font-family: Georgia, serif;
 }
 
 .obras h2 {
-    color: #F4EFE6;
-    font-size: 2rem;
-    margin-bottom: 30px;
-    border-left: 5px solid #B81D13;
-    padding-left: 15px;
+  color: #F4EFE6;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  margin-top: 0;
+  margin-bottom: 30px;
+  border-left: 5px solid #B81D13;
+  padding-left: 15px;
 }
 
 .obras dl {
-    margin: 0;
+  margin: 0;
 }
 
 .obras dt {
-    color: #E8B948;
-    font-size: 1.35rem;
-    font-weight: bold;
-    margin-top: 30px;
-    margin-bottom: 10px;
+  color: #E8B948;
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 10px;
 }
 
 .obras dd {
-    margin-left: 0;
-    margin-bottom: 12px;
-    line-height: 1.6;
-    color: #F4EFE6;
+  margin-left: 0;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #F4EFE6;
 }
 
 .obras dd a {
-    display: inline-block;
-    padding: 10px 20px;
-    color: #F4EFE6;
-    text-decoration: none;
-    border: 1px solid #E8B948;
-    border-radius: 8px;
-    background-color: rgba(184, 29, 19, 0.15);
-    transition: all 0.3s ease;
+  display: inline-block;
+  padding: 10px 20px;
+  color: #F4EFE6;
+  text-decoration: none;
+  border: 1px solid #E8B948;
+  border-radius: 8px;
+  background-color: rgba(184, 29, 19, 0.15);
+  transition: all 0.3s ease;
 }
 
 .obras dd a:hover {
-    background-color: #B81D13;
-    border-color: #B81D13;
-    color: white;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(184, 29, 19, 0.3);
+  background-color: #B81D13;
+  border-color: #B81D13;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(184, 29, 19, 0.3);
 }
 
-picture img{
-    display: block;
-    margin: 0 auto 20px;
-    max-width: 100%;
-    border-radius: 16px;
-    overflow: hidden;
+.galeria-lenin {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card-midia {
+  background-color: rgba(20, 17, 17, 0.6);
+  border: 1px solid rgba(232, 185, 72, 0.25);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-midia h3 {
+  color: #E8B948;
+  margin: 10px 0 8px;
+  font-size: 1.2rem;
+}
+
+.card-midia p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #dcd5c9;
+}
+
+picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 12px;
+  border-radius: 10px;
 }
 
 audio {
-    display: block;
-    margin: 20px auto;
-    width: 100%;
-    max-width: 600px;
+  display: block;
+  margin: 15px auto 30px;
+  width: 100%;
+  max-width: 600px;
 }
 
 video {
+  display: block;
+  margin: 20px auto 0;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* tablet e celular */
+
+@media (max-width: 768px) {
+  header {
+    padding: 30px 16px 20px;
+  }
+
+  header h1 {
+    border-left-width: 4px;
+    padding-left: 14px;
+    letter-spacing: 1px;
+  }
+
+  .section-1,
+  .obras {
+    padding: 24px 20px;
+    margin: 25px auto;
+  }
+
+  .section-1 p {
+    text-align: left;
+  }
+
+
+  .baralho {
+    height: 290px;
+    margin: 20px auto 0;
+  }
+
+  .carta {
+    width: 140px;
+  }
+
+  .esquerda {
+    transform: translateX(-75px) rotate(-8deg);
+  }
+
+  .direita {
+    transform: translateX(75px) rotate(8deg);
+  }
+
+  .baralho:hover .esquerda {
+    transform: translateX(-105px) rotate(-12deg) scale(1.05) translateY(-40px);
+  }
+
+  .baralho:hover .centro {
+    transform: translateY(-35px) rotate(12deg) scale(1.05);
+  }
+
+  .baralho:hover .direita {
+    transform: translateX(105px) rotate(15deg) scale(1.05) translateY(40px);
+  }
+
+  .banner img {
+    min-height: 220px;
+    object-fit: cover;
+  }
+
+  .banner h1 {
+    top: 26%;
+    left: 5%;
+    right: 5%;
+  }
+
+  .banner p {
+    top: 56%;
+    left: 5%;
+    right: 5%;
+    letter-spacing: 1.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  nav a {
+    text-align: center;
+  }
+
+  .obras dd a {
     display: block;
-    margin: 20px auto;
-    width: 100%;
-    max-width: 800px;
-    border-radius: 16px;
-    overflow: hidden;
+    text-align: center;
+  }
 }
