@@ -278,31 +278,44 @@ footer {
   box-shadow: 0 5px 15px rgba(184, 29, 19, 0.3);
 }
 
+/* Galeria de Fotografias (todas dentro da mesma caixa .obras, sem sub-caixas) */
 .galeria-lenin {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  width: 100%;
 }
 
 .card-midia {
-  background-color: rgba(20, 17, 17, 0.6);
-  border: 1px solid rgba(232, 185, 72, 0.25);
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.card-midia picture {
+  display: block;
+  width: 100%;
+}
+
+.card-midia picture img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto 14px;
   border-radius: 12px;
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
 }
 
 .card-midia h3 {
   color: #E8B948;
-  margin: 10px 0 8px;
-  font-size: 1.2rem;
+  margin: 0 0 6px;
+  font-size: 1.35rem;
 }
 
 .card-midia p {
   margin: 0;
-  font-size: 0.95rem;
-  color: #dcd5c9;
+  color: #F4EFE6;
+  line-height: 1.6;
 }
 
 picture img {
