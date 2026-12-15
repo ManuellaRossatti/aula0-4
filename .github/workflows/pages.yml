@@ -25,10 +25,16 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Prepare combined site
+        run: |
+          mkdir -p _site
+          cp -a projeto-final/. _site/
+          mkdir -p _site/aula04
+          cp -a aula04/. _site/aula04/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: projeto-final
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
