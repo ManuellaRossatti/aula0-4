@@ -31,6 +31,8 @@ jobs:
           cp -a projeto-final/. _site/
           mkdir -p _site/aula04
           cp -a aula04/. _site/aula04/
+          mkdir -p _site/portal-tematico
+          cp -a portal-tematico/. _site/portal-tematico/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
